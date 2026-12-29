@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Shriradhakrishnasharnam Informatics — Community Health & Governance
+# Shriradhakrishnasharnam Informatics
 
 **शुद्धं, सुलभं, सर्वोपयोगि**  
 *Open-Source, Offline-First, Trilingual Digital Utilities (हिन्दी • English • संस्कृतम्)*
