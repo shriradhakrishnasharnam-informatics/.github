@@ -1,6 +1,10 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="120" alt="Shriradhakrishnasharnam Informatics Logo" />
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo-light.svg" />
+  <img alt="Shriradhakrishnasharnam Informatics" src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo-light.svg" width="120" />
+</picture>
   <h1>Shriradhakrishnasharnam Informatics</h1>
   <p><strong>Shriradhakrishna Software Ecosystem • शुद्धं, सुलभं, सर्वोपयोगि</strong></p>
   <p><em>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</em></p>
