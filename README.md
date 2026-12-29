@@ -101,7 +101,7 @@ This `.github` repository serves as the central governance hub for all public pr
   <strong>A Shriradhakrishnasharnam Informatics Initiative</strong><br/>
   <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम</strong><br/>
   <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</strong><br/><br/>
-  <sub>Copyright &copy; 2026 B. R. Shriradhakrishnasharnam &amp; Shriradhakrishnasharnam Informatics. Licensed under GNU AGPL-3.0-or-later.</sub>
+  <sub>&copy; 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam · Licensed under GNU AGPL-3.0-or-later.</sub>
 </div>
 
 <br/>

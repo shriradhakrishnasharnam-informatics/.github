@@ -1,6 +1,9 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B45309,50:D97706,100:1E1B4B&height=190&section=header&text=Shriradhakrishnasharnam%20Informatics&fontSize=32&fontColor=FFFFFF&fontAlignY=38&desc=Open-Source%20Indian%20Digital%20Utilities%2C%20Governance%20and%20Sponsorship%20Hub&descAlignY=64&descSize=15&animation=fadeIn" width="100%" alt="Shriradhakrishnasharnam Informatics Banner" />
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="120" alt="Shriradhakrishnasharnam Informatics Logo" />
+  <h1>Shriradhakrishnasharnam Informatics</h1>
+  <p><strong>Shriradhakrishna Software Ecosystem • शुद्धं, सुलभं, सर्वोपयोगि</strong></p>
+  <p><em>Jai Shriradhakrishna • जय श्रीराधाकृष्णः</em></p>
 </div>
 
 <br/>
@@ -25,21 +28,38 @@
 
 **Jai Shriradhakrishna.**
 
-**Shriradhakrishnasharnam Informatics** is an independent, non-profit software initiative dedicated to building fast, ad-free, privacy-respecting Progressive Web Apps (PWAs), browser extensions, and native utilities rooted in Indian precision and modern engineering. Every flagship application in the **Shri** ecosystem is engineered with native trilingual support in **Hindi**, **English**, and **Classical Sanskrit**, clean Unicode Devanagari typography, and full local data ownership.
+**Shriradhakrishnasharnam Informatics** is an independent, non-profit software initiative dedicated to building fast, ad-free, privacy-respecting Progressive Web Apps (PWAs), browser extensions, and native utilities rooted in Indian precision and modern engineering. Every flagship application in the **Shriradhakrishna Software Ecosystem** is engineered with native trilingual support in **Hindi**, **English**, and **Classical Sanskrit**, clean Unicode Devanagari typography, and full local data ownership.
 
 ---
 
-## Core Software Ecosystem
+## Flagship Shriradhakrishna Software Ecosystem
 
-| Application | Repository | Focus Area |
+| Application | Repository | Live App / Releases | Focus Area |
+| :--- | :--- | :--- | :--- |
+| **Shriradhakrishna Sarvam** | [shriradhakrishna-sarvam](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-sarvam) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sarvam/) | Unified Super-App Shell, Launcher & Decentralized Media Hub |
+| **Shriradhakrishna Panchangam** | [shriradhakrishna-panchangam](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-panchangam) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-panchangam/) | Offline Hindu Panchang, Muhurta, Vrat Radar & Sanskrit Sankalpa |
+| **Shriradhakrishna Naam Jaap Sadhana** | [shriradhakrishna-naam-jaap-sadhana](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-naam-jaap-sadhana) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-naam-jaap-sadhana/) | Offline Naam Jaap counter, Mala tracker & daily bhakti sadhana |
+| **Shriradhakrishna Pratispardha** | [shriradhakrishna-pratispardha](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-pratispardha) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-pratispardha/) | Offline competitive exam preparation & Shriradhakrishna Form-Setu |
+| **Shriradhakrishna Karyalaya** | [shriradhakrishna-karyalaya](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-karyalaya) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-karyalaya/) | Offline Office Suite, Universal Reader, Media tools & Lipi-Setu |
+| **Shriradhakrishna Vittam** | [shriradhakrishna-vittam](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-vittam) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-vittam/) | Privacy-first personal finance ledger & budget management |
+| **Shriradhakrishna Aarogyam** | [shriradhakrishna-aarogyam](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-aarogyam) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-aarogyam/) | Structured health records, prescriptions & medication schedules |
+| **Shriradhakrishna Anveshaka** | [shriradhakrishna-anveshaka](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-anveshaka) | [Repo](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-anveshaka) | Privacy-Hardened Chromium Desktop-Android Browser & Chrome DevTools |
+| **Shriradhakrishna Anveshaka Agni** | [shriradhakrishna-anveshaka-agni](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-anveshaka-agni) | [Repo](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-anveshaka-agni) | Privacy-First GeckoView Android/Tablet Browser, WebExtensions & DevTools |
+| **Shriradhakrishna Sanganaka** | [shriradhakrishna-sanganaka](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-sanganaka) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-sanganaka/) | Offline Persistent Browser PC (WASM) & User-Owned Cloud PC Bridge |
+| **Shriradhakrishna Srishti Kalachakra** | [shriradhakrishna-srishti-kalachakra](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-srishti-kalachakra) | [Launch](https://shriradhakrishnasharnam-informatics.github.io/shriradhakrishna-srishti-kalachakra/) | Interactive Cosmology & Astronomical Timescale Calculator |
+
+---
+
+## Companion Browser Extensions
+
+| Extension | Repository | Focus Area |
 | :--- | :--- | :--- |
-| **Shriradhakrishna Panchangam** | [shriradhakrishna-panchangam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-panchangam) | Hindu Panchang, Muhurta, Vrat calendar, and Sanskrit Sankalpa generation |
-| **Shriradhakrishna Pratispardha** | [shriradhakrishna-pratispardha](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha) | Offline mock examinations for UPSC, State PSC, IIT-JEE, and Assistant Professor preparation |
-| **Shriradhakrishna Karyalaya** | [shriradhakrishna-karyalaya](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-karyalaya) | Offline document, spreadsheet, presentation, and Devanagari script utilities |
-| **Shriradhakrishna Vittam** | [shriradhakrishna-vittam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-vittam) | Privacy-first personal finance ledger and budget management |
-| **Shriradhakrishna Aarogyam** | [shriradhakrishna-aarogyam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-aarogyam) | Structured health records, prescription management, and medication reminders |
-| **Shriradhakrishna Anveshaka** | [shriradhakrishna-anveshaka](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-anveshaka) | Privacy-hardened Android web browser architecture |
-| **Shriradhakrishna Sarvam** | [shriradhakrishna-sarvam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sarvam) | Unified launcher integrating the Shri software suite |
+| **Background Video Player** | [shriradhakrishna-background-video-player](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-background-video-player) | Background audio/video playback continuity |
+| **Google Search Enhancer** | [shriradhakrishna-google-search-enhancer](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-google-search-enhancer) | Enhanced Google Search experience on Firefox |
+| **Stream Audio Only** | [shriradhakrishna-stream-audio-only](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-stream-audio-only) | Bandwidth-saving audio-only YouTube streaming |
+| **Web Location Xplorer** | [shriradhakrishna-web-location-xplorer](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-web-location-xplorer) | Inspect website server geolocation & transparency |
+| **Web Privacy Defender** | [shriradhakrishna-web-privacy-defender](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-web-privacy-defender) | WebRTC leak protection & IP privacy guard |
+| **Web String Modifier** | [shriradhakrishna-web-string-modifier](https://github.com/shriradhakrishnasharnam-informatics/shriradhakrishna-web-string-modifier) | Clean User-Agent switching & identity privacy |
 
 ---
 
@@ -54,7 +74,7 @@
 
 ## Community Health and Governance Hub
 
-This `.github` repository serves as the central governance hub for all public projects, open-source tools, Firefox extensions, and research initiatives under **B R Shriradhakrishnasharnam** and **Shriradhakrishnasharnam Informatics**. GitHub automatically applies these standards across all public repositories in this organization.
+This `.github` repository serves as the central governance hub for all public projects, open-source tools, browser extensions, and research initiatives under **Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam**.
 
 | Standard | File | Scope |
 | :--- | :--- | :--- |
@@ -67,7 +87,7 @@ This `.github` repository serves as the central governance hub for all public pr
 
 ---
 
-## Sponsorship and Voluntary Support 
+## Sponsorship and Voluntary Support
 
 <div align="center">
   <p><em>Contributions directly fund open Spiritual Knowledge System research, privacy-first browser extensions, and non-profit digital initiatives at Shriradhakrishnasharnam Informatics.</em></p>
@@ -90,10 +110,9 @@ This `.github` repository serves as the central governance hub for all public pr
 <div align="center">
   <strong>A Shriradhakrishnasharnam Informatics Initiative</strong><br/>
   <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम</strong><br/>
-  <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</strong>
+  <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</strong><br/>
+  <sub>© 2026 Shriradhakrishnasharnam Informatics · Founder: B. R. Shriradhakrishnasharnam</sub>
 </div>
-
-<br/>
 
 <!-- Footer Banner -->
 <div align="center">
