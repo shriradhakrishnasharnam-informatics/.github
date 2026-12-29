@@ -1,60 +1,112 @@
-
+<!-- Header Banner -->
 <div align="center">
-
-# Shriradhakrishnasharnam Informatics
-
-**शुद्धं, सुलभं, सर्वोपयोगि**  
-*Open-Source, Offline-First, Trilingual Digital Utilities (हिन्दी • English • संस्कृतम्)*
-
-[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-D84315.svg)](https://www.gnu.org/licenses/agpl-3.0.en.html)
-[![Languages](https://img.shields.io/badge/Languages-हिन्दी_%7C_English_%7C_संस्कृतम्-FF8F00.svg)](https://github.com/Shriradhakrishnasharnam-Informatics)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25_Offline_%26_Ad--Free-2E7D32.svg)](https://shriradhakrishnasharnam-informatics.github.io/)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:B45309,50:D97706,100:1E1B4B&height=190&section=header&text=Shriradhakrishnasharnam%20Informatics&fontSize=32&fontColor=FFFFFF&fontAlignY=38&desc=Shriradhakrishna%20Software%20Ecosystem%20%E2%80%A2%20Open-Source%20Indian%20Digital%20Utilities&descAlignY=64&descSize=15&animation=fadeIn" width="100%" alt="Shriradhakrishnasharnam Informatics Banner" />
 </div>
 
----
+<p align="center">
+  <img src="../shriradhakrishnasharnam-informatics-logo.svg" width="210" alt="Shriradhakrishnasharnam Informatics Logo" />
+</p>
 
-## About This Repository
+<h1 align="center">Shriradhakrishnasharnam Informatics</h1>
 
-This special `.github` repository hosts the organization-wide profile, legal governance, and contributor standards automatically applied across all public repositories under **[Shriradhakrishnasharnam Informatics](https://github.com/Shriradhakrishnasharnam-Informatics)**.
-
-| File / Path | Purpose |
-| :--- | :--- |
-| [`profile/README.md`](./profile/README.md) | Official public homepage displayed on the organization profile |
-| [`CLA.md`](./CLA.md) | Contributor License Agreement governing all Pull Requests and patches |
-| [`pull_request_template.md`](./pull_request_template.md) | Default Pull Request checklist applied automatically to every repository |
-
----
-
-## The **Shri** Open-Source Ecosystem
-
-Every application in our suite is built to run fast on everyday mobile and tablet devices—with zero ads, zero tracking, zero forced login walls, and native support for **हिन्दी**, **English**, and **संस्कृतम्**.
-
-* **Shri Panchangam** — Hindu Panchang, Tithi, Muhurta, 1-tap Sanskrit Sankalpa & classical utilities
-* **Shri Pratispardha** — All-India competitive exam mock tests, daily drills & offline Form-Setu resizer
-* **Shri Vittam** — Personal finance, Indian & global portfolio tracking & A4 Family Legacy Dossier
-* **Shri Karyalaya** — Lightweight, open-source offline workspace for documents, spreadsheets & notes
-* **Shri Aarogyam** — Accessible family health records, medicine schedules & readable prescription notes
-* **Shri Anveshaka** — Privacy-focused browsing initiative
-* **Shri Sarvam** — Unified open-source ecosystem hub
-
----
-
-## Licensing, Dual-Licensing & Brand Protection
-
-* **Open-Source License:** All public software repositories are licensed under the **GNU Affero General Public License v3.0 (GNU AGPLv3)** or later. Any modified network deployment must provide users access to the complete Corresponding Source.
-* **Commercial Dual-Licensing:** Proprietary or closed-source commercial usage requires a separate written commercial license from **Shriradhakrishnasharnam Informatics**.
-* **Trademark Reservation (AGPLv3 Section 7(e)):** The names *Shriradhakrishnasharnam Informatics*, all *Shri* product titles, and the Devanagari **श्री** saffron-vermilion emblem (`favicon.svg`) remain the exclusive property of **B. R. Shriradhakrishnasharnam / Shriradhakrishnasharnam Informatics**. Independent forks must use distinct branding.
-* **Contributing:** By submitting a Pull Request or patch to any repository in this organization, you agree to our [`CLA.md`](./CLA.md).
-
----
+<p align="center">
+  <strong>Shriradhakrishna Software Ecosystem</strong><br/>
+  Open-Source, Privacy-First Indian Digital Utilities, Governance &amp; Sponsorship Hub
+</p>
 
 <div align="center">
+  <a href="https://github.com/Shriradhakrishnasharnam">
+    <img src="https://img.shields.io/badge/Founder_Profile-@Shriradhakrishnasharnam-1E1B4B?style=for-the-badge&logo=github&logoColor=F59E0B" alt="Main GitHub Profile" />
+  </a>
+  <a href="https://shriradhakrishnasharnam-informatics.github.io/">
+    <img src="https://img.shields.io/badge/Informatics_Portal-Official_Site-B45309?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Shriradhakrishnasharnam Informatics" />
+  </a>
+  <a href="https://github.com/Shriradhakrishnasharnam/Shriradhakrishnasharnam/discussions">
+    <img src="https://img.shields.io/badge/Community-Discussions-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Discussions" />
+  </a>
+</div>
 
-**A Shriradhakrishnasharnam Informatics Initiative**  
-**श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम**  
-**श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः**
+<br/>
 
-[Official Portal](https://shriradhakrishnasharnam-informatics.github.io/) • [All Repositories](https://github.com/orgs/Shriradhakrishnasharnam-Informatics/repositories)
+---
 
+## Overview
+
+**Jai Shri Radha Krishna.**
+
+**Shriradhakrishnasharnam Informatics** is an independent, non-profit software initiative dedicated to building fast, ad-free, privacy-respecting Progressive Web Apps (PWAs), native Android browsers, browser extensions, and utilities rooted in Indian precision and modern engineering. Every flagship application in the **Shriradhakrishna Software Ecosystem** is engineered with native trilingual support in **Hindi**, **English**, and **Classical Sanskrit**, clean Unicode Devanagari typography, and full local data ownership.
+
+---
+
+## Shriradhakrishna Software Ecosystem
+
+| Application | Repository | Focus Area |
+| :--- | :--- | :--- |
+| **Shriradhakrishna Anveshaka — Chromium Browser** | [shriradhakrishna-anveshaka](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-anveshaka) | Privacy-hardened Desktop-Android Chromium browser with docked DevTools |
+| **Shriradhakrishna Anveshaka Agni — Gecko Browser** | [shriradhakrishna-anveshaka-agni](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-anveshaka-agni) | Privacy-first GeckoView Android browser with WebExtensions, VPN routing, and on-device DevTools |
+| **Shri Panchangam** | [shri-panchangam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-panchangam) | Hindu Panchang, Muhurta, Vrat calendar, and Sanskrit Sankalpa generation |
+| **Shri Pratispardha** | [shri-pratispardha](https://github.com/Shriradhakrishnasharnam-Informatics/shri-pratispardha) | Offline mock examinations for UPSC, State PSC, IIT-JEE, and Assistant Professor preparation |
+| **Shri Karyalaya** | [shri-karyalaya](https://github.com/Shriradhakrishnasharnam-Informatics/shri-karyalaya) | Offline document, spreadsheet, presentation, and Devanagari script utilities |
+| **Shri Vittam** | [shri-vittam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-vittam) | Privacy-first personal finance ledger and budget management |
+| **Shri Aarogyam** | [shri-aarogyam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam) | Structured health records, prescription management, and medication reminders |
+| **Shri Sarvam** | [shri-sarvam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-sarvam) | Unified launcher integrating the Shriradhakrishna Software Ecosystem |
+
+---
+
+## Engineering Standards
+
+1. **Local-First Privacy:** User data remains stored locally via IndexedDB and on-device storage with single-action JSON backup and restore.
+2. **Zero Commercial Clutter:** No intrusive advertisements, no third-party behavioral tracking, and no mandatory sign-in walls.
+3. **Trilingual Accessibility:** Complete localization across Hindi, English, and Classical Sanskrit, designed for legibility across standard and grayscale displays.
+4. **Transparent Governance:** Publicly auditable source code distributed under the GNU AGPL-3.0-or-later license with Commercial Dual-Licensing and Section 7(e) Trademark Reservation.
+
+---
+
+## Community Health and Governance Hub
+
+This `.github` repository serves as the central governance hub for all public projects, open-source tools, browsers, extensions, and research initiatives under **B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics**. GitHub automatically applies these standards across all public repositories in this organization.
+
+| Standard | File | Scope |
+| :--- | :--- | :--- |
+| **Sponsorship and Funding** | [`FUNDING.yml`](../FUNDING.yml) | Powers the native GitHub **Sponsor** button across repositories. |
+| **Support and Help** | [`SUPPORT.md`](../SUPPORT.md) | Directs users to Discussions, documentation, and official contact channels. |
+| **Contribution Guide** | [`CONTRIBUTING.md`](../CONTRIBUTING.md) | Standards for code, research, and Sanskrit / Hindi / English localization. |
+| **Security Policy** | [`SECURITY.md`](../SECURITY.md) | Responsible vulnerability disclosure guidelines. |
+| **Issue Templates** | [`ISSUE_TEMPLATE/`](../ISSUE_TEMPLATE) | Structured forms for Bug Reports, Feature Requests, and Research Collaborations. |
+| **Pull Request Template** | [`PULL_REQUEST_TEMPLATE.md`](../PULL_REQUEST_TEMPLATE.md) | Standardized quality checklist for incoming pull requests. |
+
+---
+
+## Sponsorship and Voluntary Support
+
+<div align="center">
+  <p><em>Contributions directly fund open Spiritual Knowledge System research, privacy-first browsers and extensions, and non-profit digital initiatives at Shriradhakrishnasharnam Informatics.</em></p>
+  <a href="https://github.com/sponsors/Shriradhakrishnasharnam" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub_Sponsors-1E1B4B?style=for-the-badge&logo=githubsponsors&logoColor=EA4AAA" alt="GitHub Sponsors" />
+  </a>
+  <a href="https://www.buymeacoffee.com/Shriradhakrishn" target="_blank">
+    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-Support-D97706?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white" alt="Buy Me A Coffee" />
+  </a>
+  <a href="https://www.paypal.com/paypalme/Shriradhakrishnasrnm" target="_blank">
+    <img src="https://img.shields.io/badge/PayPal-Contribute-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" />
+  </a>
+  <a href="https://shriradhakrishnasharnam-informatics.github.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Informatics-Support_Portal-1E1B4B?style=for-the-badge&logo=opencollective&logoColor=F59E0B" alt="Official Support Portal" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <strong>A Shriradhakrishnasharnam Informatics Initiative</strong><br/>
+  <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम</strong><br/>
+  <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</strong><br/><br/>
+  <sub>Copyright &copy; 2026 B. R. Shriradhakrishnasharnam &amp; Shriradhakrishnasharnam Informatics. Licensed under GNU AGPL-3.0-or-later.</sub>
+</div>
+
+<br/>
+
+<!-- Footer Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:D97706,100:B45309&height=100&section=footer" width="100%" alt="Footer Banner" />
 </div>
