@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <img src="../shriradhakrishnasharnam-informatics-logo.svg" width="210" alt="Shriradhakrishnasharnam Informatics Logo" />
+  <img src="https://raw.githubusercontent.com/shriradhakrishnasharnam-informatics/.github/main/assets/shriradhakrishnasharnam-informatics-logo.svg" width="210" alt="Shriradhakrishnasharnam Informatics Logo" />
 </p>
 
 <h1 align="center">Shriradhakrishnasharnam Informatics</h1>
