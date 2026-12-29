@@ -32,7 +32,7 @@
 
 ## Overview
 
-**Jai Shri Radha Krishna.**
+**Jai Shriradhakrishna.**
 
 **Shriradhakrishnasharnam Informatics** is an independent, non-profit software initiative dedicated to building fast, ad-free, privacy-respecting Progressive Web Apps (PWAs), native Android browsers, browser extensions, and utilities rooted in Indian precision and modern engineering. Every flagship application in the **Shriradhakrishna Software Ecosystem** is engineered with native trilingual support in **Hindi**, **English**, and **Classical Sanskrit**, clean Unicode Devanagari typography, and full local data ownership.
 
@@ -44,12 +44,12 @@
 | :--- | :--- | :--- |
 | **Shriradhakrishna Anveshaka — Chromium Browser** | [shriradhakrishna-anveshaka](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-anveshaka) | Privacy-hardened Desktop-Android Chromium browser with docked DevTools |
 | **Shriradhakrishna Anveshaka Agni — Gecko Browser** | [shriradhakrishna-anveshaka-agni](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-anveshaka-agni) | Privacy-first GeckoView Android browser with WebExtensions, VPN routing, and on-device DevTools |
-| **Shri Panchangam** | [shri-panchangam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-panchangam) | Hindu Panchang, Muhurta, Vrat calendar, and Sanskrit Sankalpa generation |
-| **Shri Pratispardha** | [shri-pratispardha](https://github.com/Shriradhakrishnasharnam-Informatics/shri-pratispardha) | Offline mock examinations for UPSC, State PSC, IIT-JEE, and Assistant Professor preparation |
-| **Shri Karyalaya** | [shri-karyalaya](https://github.com/Shriradhakrishnasharnam-Informatics/shri-karyalaya) | Offline document, spreadsheet, presentation, and Devanagari script utilities |
-| **Shri Vittam** | [shri-vittam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-vittam) | Privacy-first personal finance ledger and budget management |
-| **Shri Aarogyam** | [shri-aarogyam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-aarogyam) | Structured health records, prescription management, and medication reminders |
-| **Shri Sarvam** | [shri-sarvam](https://github.com/Shriradhakrishnasharnam-Informatics/shri-sarvam) | Unified launcher integrating the Shriradhakrishna Software Ecosystem |
+| **Shriradhakrishna Panchangam** | [shriradhakrishna-panchangam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-panchangam) | Hindu Panchang, Muhurta, Vrat calendar, and Sanskrit Sankalpa generation |
+| **Shriradhakrishna Pratispardha** | [shriradhakrishna-pratispardha](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-pratispardha) | Offline mock examinations for UPSC, State PSC, IIT-JEE, and Assistant Professor preparation |
+| **Shriradhakrishna Karyalaya** | [shriradhakrishna-karyalaya](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-karyalaya) | Offline document, spreadsheet, presentation, and Devanagari script utilities |
+| **Shriradhakrishna Vittam** | [shriradhakrishna-vittam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-vittam) | Privacy-first personal finance ledger and budget management |
+| **Shriradhakrishna Aarogyam** | [shriradhakrishna-aarogyam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-aarogyam) | Structured health records, prescription management, and medication reminders |
+| **Shriradhakrishna Sarvam** | [shriradhakrishna-sarvam](https://github.com/Shriradhakrishnasharnam-Informatics/shriradhakrishna-sarvam) | Unified launcher integrating the Shriradhakrishna Software Ecosystem |
 
 ---
 
@@ -64,7 +64,7 @@
 
 ## Community Health and Governance Hub
 
-This `.github` repository serves as the central governance hub for all public projects, open-source tools, browsers, extensions, and research initiatives under **B. R. Shriradhakrishnasharnam & Shriradhakrishnasharnam Informatics**. GitHub automatically applies these standards across all public repositories in this organization.
+This `.github` repository serves as the central governance hub for all public projects, open-source tools, browsers, extensions, and research initiatives under **Shriradhakrishnasharnam Informatics**. GitHub automatically applies these standards across all public repositories in this organization.
 
 | Standard | File | Scope |
 | :--- | :--- | :--- |
