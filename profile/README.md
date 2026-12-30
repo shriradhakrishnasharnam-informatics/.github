@@ -112,6 +112,15 @@ This `.github` repository serves as the central governance hub for all public pr
 <br/>
 
 <div align="center">
+  <strong>Connect</strong><br/>
+  <a href="https://www.youtube.com/Shriradhakrishnasharnam">Official YouTube Channel</a> ·
+  <a href="https://www.linkedin.com/company/shriradhakrishnasharnam-informatics">LinkedIn</a> ·
+  <a href="https://x.com/Shriradhakrsna">X</a>
+</div>
+
+<br/>
+
+<div align="center">
   <strong>A Shriradhakrishnasharnam Informatics Initiative</strong><br/>
   <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स का एक उपक्रम</strong><br/>
   <strong>श्रीराधाकृष्णशरणम् इन्फॉर्मेटिक्स इत्यस्य उपक्रमः</strong><br/>
