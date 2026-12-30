@@ -114,8 +114,8 @@ This `.github` repository serves as the central governance hub for all public pr
 <div align="center">
   <strong>Connect</strong><br/>
   <a href="https://www.youtube.com/Shriradhakrishnasharnam">Official YouTube Channel</a> ·
-  <a href="https://www.linkedin.com/company/shriradhakrishnasharnam-informatics">LinkedIn</a> ·
-  <a href="https://x.com/Shriradhakrsna">X</a>
+  <a href="https://www.linkedin.com/company/shriradhakrishnasharnam-informatics">Official LinkedIn</a> ·
+  <a href="https://x.com/Shriradhakrsna">Official X</a>
 </div>
 
 <br/>
